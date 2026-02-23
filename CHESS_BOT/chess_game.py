@@ -1,7 +1,4 @@
 
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-
 """
 Chess Game with pygame GUI + Minimax AI (depth 5)
 
@@ -616,4 +613,5 @@ class ChessGUI:
 # ----------------------------------------------------------------------
 if __name__ == "__main__":
     gui = ChessGUI()
+
     gui.run()
